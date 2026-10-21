@@ -1,0 +1,43 @@
+# Operating system and editor files
+.DS_Store
+._*
+Thumbs.db
+.vscode/
+.idea/
+*~
+
+# Python environments and caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+*.egg-info/
+
+# Local dataset paths and credentials
+configs/local*.json
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Generated results, raw recordings, features and trained models
+outputs/
+raw/
+raw_data/
+*.mat
+*.dat
+*.hea
+*.npz
+*.npy
+*.pkl
+*.pickle
+*.joblib
+*.log
+
+# Release archives
+*.zip
+*.tar.gz
