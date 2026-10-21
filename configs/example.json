@@ -1,0 +1,9 @@
+{
+  "data_dir": "../data",
+  "output_dir": "../outputs",
+  "raw_data": {
+    "DB6": null,
+    "GRABMyo": null,
+    "UniBo": null
+  }
+}

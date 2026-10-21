@@ -1,0 +1,58 @@
+path,role
+src/analysis/ablation.py,"Eight-model comparisons, covariance controls and sensitivities"
+src/analysis/covariance_study.py,"Eight-model comparisons, covariance controls and sensitivities"
+src/analysis/risk_single.py,"Eight-model comparisons, covariance controls and sensitivities"
+src/analysis/robustness.py,Compatibility entry point to scripts/run.py
+src/analysis/window_study.py,"Eight-model comparisons, covariance controls and sensitivities"
+src/budget/audit_and_run.py,Compatibility entry point to scripts/run.py
+src/budget/audit_budget_indices.py,Compatibility entry point to scripts/run.py
+src/budget/budget_indices.py,"Paired calibration-budget protocol, recognizers and index tests"
+src/budget/budget_recognizer.py,"Paired calibration-budget protocol, recognizers and index tests"
+src/budget/budget_risk.py,"Paired calibration-budget protocol, recognizers and index tests"
+src/budget/freeze_package.py,Compatibility entry point to scripts/run.py
+src/budget/paired_analysis.py,"Paired calibration-budget protocol, recognizers and index tests"
+src/budget/protocol.py,"Paired calibration-budget protocol, recognizers and index tests"
+src/budget/run_pair_pilot.py,Compatibility entry point to scripts/run.py
+src/budget/test_budget_indices.py,"Paired calibration-budget protocol, recognizers and index tests"
+src/budget/verify_budget_audit.py,Compatibility entry point to scripts/run.py
+src/core/diagnostic_math.py,TD5 and regularized RI/SI mathematical definitions
+src/core/metric_definitions.py,TD5 and regularized RI/SI mathematical definitions
+src/db6/extract_real_td5.py,Compatibility entry point to scripts/run.py
+src/db6/indices.py,"DB6 indices, feature extraction and recognizers"
+src/db6/prepare_indices.py,Compatibility entry point to scripts/run.py
+src/db6/recognizers.py,"DB6 indices, feature extraction and recognizers"
+src/db6/run_real_study.py,Compatibility entry point to scripts/run.py
+src/figures/figure1_original.py,Final manuscript and supplementary figure functions
+src/figures/figure4_v11.py,Final manuscript and supplementary figure functions
+src/figures/figure_s1.py,Final manuscript and supplementary figure functions
+src/figures/figures_v6.py,Final manuscript and supplementary figure functions
+src/grabmyo/adapter.py,"GRABMyo indexing, record reading and numerical adapter"
+src/grabmyo/audit.py,"GRABMyo indexing, record reading and numerical adapter"
+src/grabmyo/build_protocol.py,"GRABMyo indexing, record reading and numerical adapter"
+src/grabmyo/common.py,"GRABMyo indexing, record reading and numerical adapter"
+src/grabmyo/report.py,Compatibility entry point to scripts/run.py
+src/grabmyo/risk.py,"GRABMyo indexing, record reading and numerical adapter"
+src/grabmyo/run.py,Compatibility entry point to scripts/run.py
+src/interfaces.py,Portable input validation and command dispatch
+src/matching/matched.py,Source covariance count matching
+src/matching/matched_report.py,Compatibility entry point to scripts/run.py
+src/pipeline.py,Portable input validation and command dispatch
+src/prediction/refit_sensitivity.py,Nested participant validation and error-rate prediction
+src/prediction/reproduce_predictions.py,Nested participant validation and error-rate prediction
+src/prediction/risk_prediction.py,Nested participant validation and error-rate prediction
+src/raw_pipeline.py,Portable input validation and command dispatch
+src/unibo/external.py,UniBo-INAIL numerical adapter
+data/db6_budget_inputs.csv,Derived analysis input or numerical reference; see docs/data_sources.md
+data/db6_original_inputs.csv,Derived analysis input or numerical reference; see docs/data_sources.md
+data/figures/Figure2_source.csv,Derived analysis input or numerical reference; see docs/data_sources.md
+data/figures/Figure3_source.csv,Derived analysis input or numerical reference; see docs/data_sources.md
+data/figures/Figure4_source.csv,Derived analysis input or numerical reference; see docs/data_sources.md
+data/figures/FigureS1_source.csv,Derived analysis input or numerical reference; see docs/data_sources.md
+data/figures/FigureS2_source.csv,Derived analysis input or numerical reference; see docs/data_sources.md
+data/matched_risk_inputs.csv,Derived analysis input or numerical reference; see docs/data_sources.md
+data/reference/main_contrasts.csv,Derived analysis input or numerical reference; see docs/data_sources.md
+data/reference/main_mae.csv,Derived analysis input or numerical reference; see docs/data_sources.md
+data/reference/matched_participant_effects.csv,Derived analysis input or numerical reference; see docs/data_sources.md
+data/reference/recognition_duration_summary.csv,Derived analysis input or numerical reference; see docs/data_sources.md
+data/risk_inputs.csv,Derived analysis input or numerical reference; see docs/data_sources.md
+data/window_inputs.csv,Derived analysis input or numerical reference; see docs/data_sources.md

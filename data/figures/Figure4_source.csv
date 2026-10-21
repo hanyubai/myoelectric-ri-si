@@ -1,0 +1,16 @@
+﻿dataset,budget,contrast,state,estimate,ci_lower,ci_upper,participant_sd,positive_subjects,negative_subjects,n,unit
+DB6,1,target_minus_source_class,original_full_source,2.5130670153016625,1.126269561174251,3.7531331410300077,2.2298640319986163,8,2,10,percentage points
+DB6,1,target_minus_source_class,matched_source_20draw_mean,2.485851785430293,1.1139305525436407,3.7182045233584193,2.2187975108003846,8,2,10,percentage points
+DB6,1,target_minus_source_class,matched_minus_original,-0.02721522987136913,-0.08070873332015396,0.011979999622326088,0.08083533796288586,4,6,10,percentage points
+DB6,2,target_minus_source_class,original_full_source,1.2301673228688415,0.4378887230367767,1.9793325415504952,1.303821063262497,8,2,10,percentage points
+DB6,2,target_minus_source_class,matched_source_20draw_mean,1.6126875745018736,0.7277219609531438,2.438607631465443,1.4383438315618222,9,1,10,percentage points
+DB6,2,target_minus_source_class,matched_minus_original,0.38252025163303205,-2.7698660728692202e-06,1.1475629148834896,1.2096371351929864,7,3,10,percentage points
+GRABMyo,1,target_minus_source_class,original_full_source,-0.5427343360617106,-1.1065196393532595,-0.0318827678631741,1.8462458454265378,19,24,43,percentage points
+GRABMyo,1,target_minus_source_class,matched_source_20draw_mean,-0.2333455897798654,-0.5411696233661616,0.09148332377846762,1.0695342424146115,16,27,43,percentage points
+GRABMyo,1,target_minus_source_class,matched_minus_original,0.30938874628184515,0.015469415446203828,0.663921858523573,1.084023865195542,25,18,43,percentage points
+GRABMyo,2,target_minus_source_class,original_full_source,-0.15060958694285287,-0.4233086490425971,0.12507811491301446,0.9526962819822465,21,22,43,percentage points
+GRABMyo,2,target_minus_source_class,matched_source_20draw_mean,-0.16815554877254402,-0.4213773360367447,0.08773615915435132,0.9012736484505396,18,25,43,percentage points
+GRABMyo,2,target_minus_source_class,matched_minus_original,-0.017545961829691127,-0.09675245073158946,0.0638500498025267,0.26908284081197553,21,22,43,percentage points
+UniBo,1,target_minus_source_class,original_full_source,-0.1125411398347053,-0.6468961312279877,0.5453388747473292,0.88209308869664,2,5,7,percentage points
+UniBo,1,target_minus_source_class,matched_source_20draw_mean,0.30891331812121897,-0.12071581918095811,0.7324417075917979,0.6278441213774808,4,3,7,percentage points
+UniBo,1,target_minus_source_class,matched_minus_original,0.42145445795592423,-0.07118563854753439,0.924517980826245,0.7293655435928784,4,3,7,percentage points

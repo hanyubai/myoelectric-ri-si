@@ -1,0 +1,5 @@
+# Direct dependencies tested with Python 3.12.14 on macOS.
+numpy==2.3.5
+scipy==1.18.1
+matplotlib==3.11.2
+threadpoolctl==3.7.0
